@@ -1,0 +1,38 @@
+# Normalize text files to LF across Windows/macOS/Linux
+* text=auto eol=lf
+
+# Source, config, and documentation files
+*.py text eol=lf
+*.pyi text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.j2 text eol=lf
+*.css text eol=lf
+*.csv text eol=lf
+*.gcsl text eol=lf
+*.sh text eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files
+*.exe binary
+*.dll binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.parquet binary
+*.duckdb binary
+*.sqlite binary
+*.zip binary
